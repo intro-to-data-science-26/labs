@@ -2,9 +2,6 @@
 
 ## Lab Sessions
 
-> [!CAUTION]
-> Lab materials for future sessions might not be ready yet. We revise the materials on an ongoing basis.
-
 1. (Week 37) Introduction, R basics, and best practices \[[**.html**](https://raw.githack.com/intro-to-data-science-26/labs/main/01_intro/1-intro-lab.html) | [**.Rmd**](https://github.com/intro-to-data-science-26/labs/blob/main/01_intro/1-intro-lab.Rmd)\]
 2. (Week 38) Functions and Iteration \[[**.html**](https://rawcdn.githack.com/intro-to-data-science-26/labs/825789a67b59dac106ae9f9bdb12ae244267c29e/02_functions/2-functions.html) | [**.Rmd**](https://github.com/intro-to-data-science-26/labs/blob/main/02_functions/2-functions.Rmd)\]
 3. (Week 39) Debugging, Automation and Scheduling \[[**.html**](https://raw.githack.com/intro-to-data-science-26/labs/main/03_automation/3-automation-lab.html) | [**.Rmd**](https://github.com/intro-to-data-science-26/labs/blob/main/03_automation/3-automation-lab.Rmd)\]
